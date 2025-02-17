@@ -102,12 +102,20 @@ Welcome to the BAE305-SP25-Lab-3 wiki!
 
 # Discussion
 
-## Discussion Question 1
+## Part 1-LED Driving Circuits
+### Discussion Question 1
+* How does the current through the LED compare between circuits 1 and 2?
+
+### Discussion Question 2
+* The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+
+## Part 2-Motor Driving Circuit
+### Discussion Question 1
 * What is the voltage drop (VCE) across the transistor (Q1) when
 the motor is in the Fast setting? How does this compare with the circuit that drove the
 LED?
 
-## Discussion Question 2
+### Discussion Question 2
 * How much current is going through the motor in the Fast
 setting? How does this compare to the current that the LED circuit used? If the switch
 was only just barely able to meet the current requirements of the LED, could it support
