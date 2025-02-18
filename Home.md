@@ -22,9 +22,6 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 
 Figure 1
 ![Figure 1](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true)
-<div style="width: 200px; overflow: hidden;">
-<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true" alt="alt text" style="width: 50%; height: auto;">
-</div>
 
 * Build the circuit as shown in Figure 1. Connect the circuit to the power source.
 * When adding in the switch, make sure the pin in the middle is connected to the LED and the pin on the side is connected to ground. 
