@@ -140,7 +140,7 @@ The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We wo
 * What is the voltage drop (VCE) across the transistor (Q1) when
 the motor is in the Fast setting? How does this compare with the circuit that drove the
 LED?
-In the motor-transistor circuit, the voltage drop (Vce) across the transistor was measured to be approximately 4.64V when the motor was on the "fast" speed. In the LED-transistor circuit, the voltage drop across the transistor when the LED was at the brightest point was measured to be 0.065V. This is a sigfnicant difference that can be attributed to
+In the motor-transistor circuit, the voltage drop (Vce) across the transistor was measured to be approximately 4.64V when the motor was on the "fast" speed. In the LED-transistor circuit, the voltage drop across the transistor when the LED was at the brightest point was measured to be 0.065V. This is a significant difference that can be attributed to the fact that the motor requires much more power, so to supply the necessary current, the transistor needs to be in the active region. This is in contrast to the circuit with the LED, where the transistor will be in the saturation region and thus have a much smaller voltage drop across it.
 
 ### Discussion Question 2
 * How much current is going through the motor in the Fast
