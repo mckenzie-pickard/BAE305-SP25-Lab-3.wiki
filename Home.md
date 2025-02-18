@@ -21,7 +21,7 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 * Before building the circuit shown in Figure 1, measure the resistor values for the resistors needed in the lab (Table 1).
 
 Figure 1
-![Figure 1](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true)
+
 <div style="width: 200px; overflow: hidden;">
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true" alt="alt text" style="width: 100%; height: auto;">
 </div>
