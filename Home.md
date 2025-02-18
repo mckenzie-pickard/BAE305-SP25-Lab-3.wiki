@@ -110,18 +110,7 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 ### Discussion Question 2
 * The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
-In this circuit, we were able to achieve a voltage drop across the transistor of approximately 0.024V. This is significantly lower than the maximum voltage drop (VCE) of 1.2V required to be within the saturation region. We can also prove whether we are in the saturation region  or not by computing the ratio of the base current (Ib) to collector current (Ic). Based on the values measured and recorded in *Table , this results in a current gain (ß) of Therefore, we are operating in the saturation region.
-Based on the VCE measurement you provided earlier (0.024V), it is significantly lower than the 1.2V specified in the datasheet as the maximum voltage drop at saturation. This suggests that your transistor is operating well below the expected VCE for saturation according to the datasheet.
-
-Comparison with Datasheet:
-Measured VCE = 0.024V (from your circuit)
-Datasheet VCE (max at saturation) = 1.2V
-This indicates that VCE is much lower than the maximum specified for saturation in the datasheet, which suggests that the transistor is in deep saturation, as the voltage drop is very small.
-
-Conclusion:
-Yes, the transistor is in the saturation region.
-The very low VCE (0.024V) means the transistor is effectively acting as a switch, allowing most of the supply voltage to drop across the load (the LED and resistor), with very little voltage wasted across the transistor.
-Your transistor seems to be working efficiently in saturation, with a very small VCE compared to the 1.2V maximum specified in the datasheet for saturation. This means the transistor is indeed in the saturation region, ensuring efficient switching with minimal power loss.
+In this circuit, we were able to achieve a voltage drop across the transistor of approximately 0.024V. This is significantly lower than the maximum voltage drop (VCE) of 1.2V required to be within the saturation region. We can also prove whether we are in the saturation region  or not by computing the ratio of the base current (Ib) to collector current (Ic). Based on the values measured and recorded in *Table 3*, this calculation results in a current gain (ß) of approximately ß = (15.79mA)/(4.31mA) = 3.66. For saturation, this value should be between 5-10 or lower. Therefore, we can confirm that we are operating in the saturation region.
 
 ## Part 2-Motor Driving Circuit
 ### Discussion Question 1
