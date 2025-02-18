@@ -53,6 +53,14 @@ Figure 4
 
 ## Test Procedures
 
+* Use the DMM to measure the actual resistance of each resistor before building the circuits.
+* After assembling Figure 1, make sure the LED, resistor, and switch are properly connected.
+* While filling out the tables for Figures 1-2, make sure to record the voltage across the LED and resistor when the switch is on and off.
+* For Figure 2, calculate current using Ohm’s Law based on measured voltage drops across known resistances using Table 3’s values.
+* For Figures 3 and 4, use a small screwdriver to adjust the potentiometer voltage and resistance. When adjusting, check with the DMM to make sure you are getting the values you want.
+* When determining LED brightness, connect the DMM to T2 to see whether or not the voltage changes. If the voltage doesn’t change, then the brightness isn’t changing. Use this to help determine the minimum and maximum brightness points. 
+* When determining the motor’s speed and whether or not it’s moving, connect the DMM up to T2. If the voltage at T2 isn’t changing, then the speed isn’t changing. Use this method to help identify the minimum and maximum speed points. 
+
 # Results
 *Table 1. Real values of the resistors.
 |Resistor (Nominal Value)|Actual Value|
