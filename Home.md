@@ -105,15 +105,15 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 
 ## Part 1-LED Driving Circuits
 ### Discussion Question 1
-* How does the current through the LED compare between circuits 1 and 2?
+How does the current through the LED compare between circuits 1 and 2?
 
-### In Circuit 1, we measured the current through the LED to be approximately 11.62mA. In Circuit 2, the current throught the LED was approximately 15.79mA. The current through the LED in circuit 2 is larger as a result of the transistors ability to "amplify" the current. This is because our base current into the transistor (4.31mA) is amplified by the ß=3.66. This factor yields a current into the collector of approximately 15.79mA (if we neglect the voltage drop across the transistor since it is assumed to be in saturation). This result is larger than the value of 11.62mA which is limited by the voltage drop across the LED and the resistor size:
+* In Circuit 1, we measured the current through the LED to be approximately 11.62mA. In Circuit 2, the current throught the LED was approximately 15.79mA. The current through the LED in circuit 2 is larger as a result of the transistors ability to "amplify" the current. This is because our base current into the transistor (4.31mA) is amplified by the ß=3.66. This factor yields a current into the collector of approximately 15.79mA (if we neglect the voltage drop across the transistor since it is assumed to be in saturation). This result is larger than the value of 11.62mA which is limited by the voltage drop across the LED and the resistor size:
 ### Current across LED = I(LED) = (5V-1.817)/(270Ω) ≈ 11.62mA
 
 ### Discussion Question 2
-* The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
-** In this circuit, we were able to achieve a voltage drop across the transistor of approximately 0.024V. This is significantly lower than the maximum voltage drop (VCE) of 1.2V required to be within the saturation region. We can also prove whether we are in the saturation region  or not by computing the ratio of the base current (Ib) to collector current (Ic). Based on the values measured and recorded in *Table 3*, this calculation results in a current gain (ß) of approximately ß = (15.79mA)/(4.31mA) = 3.66. For saturation, this value should be between 5-10 or lower. Therefore, we can confirm that we are operating in the saturation region.
+* In this circuit, we were able to achieve a voltage drop across the transistor of approximately 0.024V. This is significantly lower than the maximum voltage drop (VCE) of 1.2V required to be within the saturation region. We can also prove whether we are in the saturation region  or not by computing the ratio of the base current (Ib) to collector current (Ic). Based on the values measured and recorded in *Table 3*, this calculation results in a current gain (ß) of approximately ß = (15.79mA)/(4.31mA) = 3.66. For saturation, this value should be between 5-10 or lower. Therefore, we can confirm that we are operating in the saturation region.
 
 ## Part 2-Motor Driving Circuit
 ### Discussion Question 1
