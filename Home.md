@@ -124,6 +124,7 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 How does the current through the LED compare between circuits 1 and 2?
 
 * In Circuit 1, we measured the current through the LED to be approximately 11.62mA. In Circuit 2, the current throught the LED was approximately 15.79mA. The current through the LED in circuit 2 is larger as a result of the transistors ability to "amplify" the current. Since our transistor is in the saturation region, our base current into the transistor (4.31mA) is amplified by a factor of ß=3.66. This factor yields a current into the collector of approximately 15.79mA (if we neglect the voltage drop across the transistor since it is assumed to be in saturation). This result is larger than the value of 11.62mA from Circuit 1, which is limited by the voltage drop across the LED and the resistor size as shown in the calculation below:
+
 * Current across LED = I(LED) = (5V-1.817)/(270Ω) ≈ 11.62mA. This aligns with our measured value and illustrates the effect that the transistor has on increasing the current through the LED.
 
 Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage?
@@ -137,15 +138,14 @@ The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We wo
 
 ## Part 2-Motor Driving Circuit
 ### Discussion Question 1
-* What is the voltage drop (VCE) across the transistor (Q1) when
-the motor is in the Fast setting? How does this compare with the circuit that drove the
+What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the
 LED?
-In the motor-transistor circuit, the voltage drop (Vce) across the transistor was measured to be approximately 4.64V when the motor was on the "fast" speed. In the LED-transistor circuit, the voltage drop across the transistor when the LED was at the brightest point was measured to be 0.065V. This is a significant difference that can be attributed to the fact that the motor requires much more power, so to supply the necessary current, the transistor needs to be in the active region. This is in contrast to the circuit with the LED, where the transistor will be in the saturation region and thus have a much smaller voltage drop across it.
+* In the motor-transistor circuit, the voltage drop (Vce) across the transistor was measured to be approximately 4.64V when the motor was on the "fast" speed. In the LED-transistor circuit, the voltage drop across the transistor when the LED was at the brightest point was measured to be 0.065V. This is a significant difference that can be attributed to the fact that the motor requires much more power, so to supply the necessary current, the transistor needs to be in the active region. This is in contrast to the circuit with the LED, where the transistor will be in the saturation region and thus have a much smaller voltage drop across it.
 
 ### Discussion Question 2
-* How much current is going through the motor in the Fast
-setting? How does this compare to the current that the LED circuit used? If the switch
-was only just barely able to meet the current requirements of the LED, could it support
+How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support
 the motor directly or would the transistor switch be required?
+
+* In the Fast motor setting, the current through the motor was 48.5mA. This is significantly higher than the current through the bright LED, which was approximately 11.43mA. Therefore if the switch was only just barely able to meet the current requirements of the LED, it would not be capable of supporting the motor circuit. The overload of current through this switch would cause the switch to potentially burn out and fail. Therefore, the transistor switch is necessary to protect all of the components.
 
 # Conclusion
