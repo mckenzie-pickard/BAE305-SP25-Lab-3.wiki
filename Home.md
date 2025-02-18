@@ -62,14 +62,14 @@ Figure 4
 * When determining the motor’s speed and whether or not it’s moving, connect the DMM up to T2. If the voltage at T2 isn’t changing, then the speed isn’t changing. Use this method to help identify the minimum and maximum speed points. 
 
 # Results
-*Table 1. Real values of the resistors.
+Table 1. Real values of the resistors.
 |Resistor (Nominal Value)|Actual Value|
 |:--:|:--:|
 |270 Ω|268.9 Ω|
 |1000 Ω|990 Ω|
 |2.2 Ω| 2.2 Ω|
 
-*Table 2. Measurements in a Circuit with an LED directly connected to a switch.
+Table 2. Measurements in a Circuit with an LED directly connected to a switch.
 |Test Point| Voltage (Switch On) (V) | Voltage (Switch Off) (V) |
 |:--:|:--:|:--:|
 |T1| 4.997 | 4.997| 
@@ -84,7 +84,7 @@ Figure 4
 | | Current Through (Switch On) | Current Through (Switch Off) |
 | LED1 | 11.62 mA | 0.01 mA |
 
-*Table 3. Measurements on a circuit with an LED Connected Through a Transistor.
+Table 3. Measurements on a circuit with an LED Connected Through a Transistor.
 |Test Point| Voltage (Switch On) (V) | Voltage (Switch Off) (V) |
 |:--:|:--:|:--:|
 |T2| 1.840 | 4.984 | 
@@ -102,7 +102,7 @@ Figure 4
 | LED1 (I C) | 15.79 mA | 0 A |
 | R2 (I B) | 4.31 mA | 0 A |
 
-*Table 4. Controlling LED Current using a Transistor.
+Table 4. Controlling LED Current using a Transistor.
 | Test Point | Voltage (DIM LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
 |:--:|:--:|:--:|:--:|:--:|
 |T2| 4.423 | 1.937 | 1.888 | 1.882|
@@ -120,7 +120,7 @@ Figure 4
 |R2 (I B)| 4.30 mA | 4.30 mA | 4.30 mA | 4.32 mA |
 |Gain (IC/IB) | 0.637|2.616|2.656|2.646|
 
-*Table 5. Controlling Motor Current and Speed using a Transistor
+Table 5. Controlling Motor Current and Speed using a Transistor
 | Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast Motor) |
 |:--:|:--:|:--:|:--:|:--:|
 |T2| 4.970 | 4.958 | 4.900 | 4.835 |
