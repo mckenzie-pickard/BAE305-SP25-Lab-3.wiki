@@ -26,6 +26,9 @@ Figure 1
 * When adding in the switch, make sure the pin in the middle is connected to the LED and the pin on the side is connected to ground. 
 * Fill out Table 2 while using the DMM.
 * Remove the switch from the circuit (Figure 1) and replace it with the transistor. The middle pin of the transistor should connect with the LED light. Add in the switch to the side of the circuit, it will be used in Figure 2. 
+
+Figure 2
+![Figure 2](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3567.jpg?raw=true)
 * When building Figure 2, connect a +5V power supply terminal to the switch. Connect the 1kΩ resistor to the switch and to the top pin of the transistor. 
 * Connect the bottom pin of the transistor, the one not currently connected to anything, to ground. 
 * Fill out Table 3 using the DMM
