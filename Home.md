@@ -133,28 +133,28 @@ Figure 4
 
 ## Part 1-LED Driving Circuits
 ## Discussion Question 1
-### How does the current through the LED compare between circuits 1 and 2?
+How does the current through the LED compare between circuits 1 and 2?
 
 * In Circuit 1, we measured the current through the LED to be approximately 11.62mA. In Circuit 2, the current throught the LED was approximately 15.79mA. The current through the LED in circuit 2 is larger as a result of the transistors ability to "amplify" the current. Since our transistor is in the saturation region, our base current into the transistor (4.31mA) is amplified by a factor of ß=3.66. This factor yields a current into the collector of approximately 15.79mA (if we neglect the voltage drop across the transistor since it is assumed to be in saturation). This result is larger than the value of 11.62mA from Circuit 1, which is limited by the voltage drop across the LED and the resistor size as shown in the calculation below:
 
 * Current across LED = I(LED) = (5V-1.817)/(270Ω) ≈ 11.62mA. This aligns with our measured value and illustrates the effect that the transistor has on increasing the current through the LED.
 
-### Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage?
+Use the fine control in the power supply to make sure the transistor is in the saturation region. What should you see happen to IC as you change the voltage?
 
 * Provided that we do not leave the saturation region, we should see that the current Ic is largely independent of the supplied voltage. This is because the Ic current will be determined simply from the gain (ß) and the base current Ib.
 
 ## Discussion Question 2
-### The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
 * In this circuit, we achieved a voltage drop across the transistor of approximately 0.024V. This is significantly lower than the maximum voltage drop (VCE) of 1.2V required to be within the saturation region. We can also prove whether we are in the saturation region or not by computing the ratio of the base current (Ib) to the collector current (Ic). Based on the values measured and recorded in *Table 3*, this calculation results in a current gain (ß) of approximately ß = (15.79mA)/(4.31mA) = 3.66. For saturation, this value should be between 5-10 or lower. Therefore, we can confirm that we are operating in the saturation region.
 
 ## Part 2-Motor Driving Circuit
 ## Discussion Question 1
-### What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
+What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
 * In the motor-transistor circuit, the voltage drop (Vce) across the transistor was measured to be approximately 4.64V when the motor was on the "fast" speed. In the LED-transistor circuit, the voltage drop across the transistor when the LED was at the brightest point was measured to be 0.065V. This is a significant difference that can be attributed to the fact that the motor requires much more power, so to supply the necessary current, the transistor needs to be in the active region. This is in contrast to the circuit with the LED, where the transistor will be in the saturation region and thus have a much smaller voltage drop across it.
 
 ## Discussion Question 2
-### How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
 
 * In the Fast motor setting, the current through the motor was 48.5mA. This is significantly higher than the current through the bright LED, which was approximately 11.43mA. Therefore if the switch was only just barely able to meet the current requirements of the LED, it would not be capable of supporting the motor circuit. The overload of current through this switch would cause the switch to potentially burn out and fail. Therefore, the transistor switch is necessary to protect all of the components.
 
