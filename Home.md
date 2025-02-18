@@ -41,7 +41,7 @@ Figure 3
 ### Part 2-Motor Driving Circuit
 
 Figure 4
-
+![Figure 4](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3565.jpg?raw=true)
 * To build Figure 4, remove the 270Ω resistor and replace it with the 2.2Ω resistor. 
 * Add in the motor, positive end connecting with the 2.2Ω resistor, and make it parallel with the LED light. This would allow the middle pin of the transistor to connect with the negative end of the motor and the negative end of the LED.
 * Fill out Table 5 using the DMM
