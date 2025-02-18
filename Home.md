@@ -21,7 +21,7 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 * Before building the circuit shown in Figure 1, measure the resistor values for the resistors needed in the lab (Table 1).
 
 Figure 1  
-\<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true" width="500" height="500">
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3562.jpg?raw=true" width="500" height="500">
 * Build the circuit as shown in Figure 1. Connect the circuit to the power source.
 * When adding in the switch, make sure the pin in the middle is connected to the LED and the pin on the side is connected to ground. 
 * Fill out Table 2 while using the DMM.
