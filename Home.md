@@ -32,7 +32,7 @@ In this lab, our group built several circuits to explore the usage of bipolar ju
 ### Part 2-Motor Driving Circuit
 * To build Figure 4, remove the 270Ω resistor and replace it with the 2.2Ω resistor. 
 * Add in the motor, positive end connecting with the 2.2Ω resistor, and make it parallel with the LED light. This would allow the middle pin of the transistor to connect with the negative end of the motor and the negative end of the LED.
-*Fill out Table 5 using the DMM
+* Fill out Table 5 using the DMM
 
 ## Test Equipment
 * Digital Multimeter
