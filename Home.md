@@ -30,12 +30,14 @@ Figure 1
 
 Figure 2
 ![Figure 2](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3567.jpg?raw=true)
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3567.jpg?raw=true" width="500" height="500">
 * When building Figure 2, connect a +5V power supply terminal to the switch. Connect the 1kΩ resistor to the switch and to the top pin of the transistor. 
 * Connect the bottom pin of the transistor, the one not currently connected to anything, to ground. 
 * Fill out Table 3 using the DMM
 
 Figure 3
 ![Figure 3](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3564.jpg?raw=true)
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3564.jpg?raw=true" width="500" height="500">
 * To build Figure 3, remove the switch completely, as it won’t be used for this circuit, and replace it with the 1kΩ trimmer potentiometer. 
 * The middle pin of the potentiometer should be connected with the 1k resistor from the previous circuit. The bottom end should be connected to ground and the top one to the +5V power supply terminal.
 * Fill out Table 4 using the DMM.
@@ -43,6 +45,7 @@ Figure 3
 
 Figure 4
 ![Figure 4](https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3565.jpg?raw=true)
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab-3/blob/main/IMG_3565.jpg?raw=true" width="500" height="500">
 * To build Figure 4, remove the 270Ω resistor and replace it with the 2.2Ω resistor. 
 * Add in the motor, positive end connecting with the 2.2Ω resistor, and make it parallel with the LED light. This would allow the middle pin of the transistor to connect with the negative end of the motor and the negative end of the LED.
 * Fill out Table 5 using the DMM
